@@ -1,12 +1,13 @@
-# Student Portfolio Website
+## Project Objectives
 
-## Project Description
-This is a simple student portfolio website
-created using HTML and CSS.
+1. Learn HTML and CSS.
+2. Create a personal portfolio.
+3. Understand website development.
+4. Practice Git and GitHub.
 
-## Planned Features
-1. Home Page
-2. About Me
-3. Skills
-4. Projects
-5. Contact Information
+## Technologies Used
+
+- HTML
+- CSS
+- Git
+- GitHub
